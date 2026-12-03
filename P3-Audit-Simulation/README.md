@@ -1,24 +1,32 @@
-# Accounting Portfolio — Milind
+# P3 — Statutory Audit Simulation: Expenses, Payables & Cut-off
 
-Three projects that take one company through one quarter: close the books, check the tax, then audit the result. Each project picks up where the one before it left off.
+An audit of the quarter closed in P1, done as the junior on the engagement, from materiality to a conclusion.
 
-| # | Project | What it shows |
-|---|---|---|
-| P1 | [Quarter-End Close & Reconciliation Pack](P1-Quarter-End-Close) | Record to Report: trial balance, bank and vendor reconciliations, 15 adjusting entries, Schedule III statements |
-| P2 | [GST & TDS Compliance](P2-GST-TDS-Compliance) | GSTR-1/3B, invoice-level GSTR-2B reconciliation, TDS review, Sec 50 and 201(1A) interest, Form 26AS |
-| P3 | [Statutory Audit Simulation](P3-Audit-Simulation) | Materiality, analytics, sampling, vouching, unrecorded liabilities, misstatements, control findings |
+![Summary of misstatements](images/misstatements.png)
 
-**The company is fictional.** Sahyadri Tooling & Supplies Pvt Ltd, its customers, suppliers and every figure are simulated for this portfolio. GSTIN and PAN values are dummy formats.
+## What I did
 
-## How to read the files
+1. Set materiality at ₹2.2 lakh (5% of PBT) and performance materiality at ₹1.65 lakh (SA 320).
+2. Compared Q3 with Q2 account by account and investigated the significant movements (SA 520).
+3. Tested all 47 expense vouchers by formula: amount vs invoice, period, approval, duplicates.
+4. Sampled 31 items covering 89% of the value and vouched each for amount, period, approval, purpose and tax compliance (SA 530, SA 500).
+5. Searched January payments for liabilities missing at year-end.
+6. Summarised the misstatements and evaluated them against materiality (SA 450); prepared a procure-to-pay control matrix (SA 265).
 
-- **PDF** — the key working papers. GitHub shows it in the browser; click it.
-- **Excel workbook** — the full file with source data and live formulas. Download it to see how every number is built. The cover sheet has an index, the headline results and a checks panel; every check should read OK.
+## What the audit found
 
-Formatting follows the CFI modelling standard: blue = source data or assumption, black = formula, orange = a check that has failed.
+- ₹2.12 lakh of goods received in December but never recorded — above performance materiality on its own.
+- A January invoice booked in December (cut-off).
+- A director's personal holiday paid by the company.
+- A posting error, a second unrecorded liability, and the tax findings from P2.
 
-## Tools
+Eight misstatements totalling ₹3.9 lakh, above overall materiality, so all must be corrected before sign-off. Net effect on PBT: –₹1.38 lakh. Seven control findings.
 
-Microsoft Excel (SUMIFS, INDEX/MATCH, conditional formatting, print-ready working papers). Framework: Ind AS and Schedule III; Indian GST and income-tax law as assumed for the exercise; ICAI Standards on Auditing.
+![Vouching](images/vouching.png)
 
-Also see my equity research project: [TMCV initiation of coverage](https://github.com/mil1zt/tmcv-equity-research).
+## Files
+
+- `Milind_P3_Audit_Simulation_Working_Papers.pdf` — key working papers
+- `Milind_P3_Audit_Simulation.xlsx` — full workbook
+
+*Simulated data; the company is fictional.*
