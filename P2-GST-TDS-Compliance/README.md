@@ -2,7 +2,7 @@
 
 Three months of GST returns and a TDS review for the same company, with every purchase invoice checked against GSTR-2B before any credit is claimed.
 
-![ITC reconciliation](images/itc-reconciliation.png)
+![ITC reconciliation](itc-reconciliation.png)
 
 ## What I did
 
@@ -23,7 +23,7 @@ Three months of GST returns and a TDS review for the same company, with every pu
 | November TDS deposited late | Sec 201(1A) interest; total ₹2,092 |
 | Customer TDS reported wrongly in Form 26AS | Revision requested |
 
-![GSTR-3B working](images/gstr-3b.png)
+![GSTR-3B working](gstr-3b.png)
 
 ## Files
 
