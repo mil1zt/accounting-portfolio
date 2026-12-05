@@ -2,7 +2,7 @@
 
 An audit of the quarter closed in P1, done as the junior on the engagement, from materiality to a conclusion.
 
-![Summary of misstatements](images/misstatements.png)
+![Summary of misstatements](misstatements.png)
 
 ## What I did
 
@@ -22,7 +22,7 @@ An audit of the quarter closed in P1, done as the junior on the engagement, from
 
 Eight misstatements totalling ₹3.9 lakh, above overall materiality, so all must be corrected before sign-off. Net effect on PBT: –₹1.38 lakh. Seven control findings.
 
-![Vouching](images/vouching.png)
+![Vouching](vouching.png)
 
 ## Files
 
