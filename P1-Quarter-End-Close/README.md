@@ -2,7 +2,7 @@
 
 A full quarter-end close (Q3 FY 2026-27) for a simulated Hyderabad trading company: from 768 ledger lines to Schedule III financial statements, with every reconciliation tying to zero.
 
-![Bank reconciliation](images/bank-reconciliation.png)
+![Bank reconciliation](bank-reconciliation.png)
 
 ## What I did
 
@@ -30,7 +30,7 @@ A full quarter-end close (Q3 FY 2026-27) for a simulated Hyderabad trading compa
 | Profit for the period | 33,60,954 |
 | Checks passing | 10 of 10 |
 
-![Financial statements](images/financial-statements.png)
+![Financial statements](financial-statements.png)
 
 ## Files
 
